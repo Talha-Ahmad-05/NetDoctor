@@ -1,0 +1,710 @@
+{
+  "normal_001": [],
+  "normal_002": [],
+  "normal_003": [],
+  "normal_004": [],
+  "normal_005": [],
+  "normal_006": [],
+  "normal_007": [],
+  "normal_008": [],
+  "normal_009": [],
+  "normal_010": [],
+  "normal_011": [],
+  "normal_012": [],
+  "normal_013": [],
+  "normal_014": [],
+  "normal_015": [],
+  "normal_016": [],
+  "normal_017": [],
+  "normal_018": [],
+  "normal_019": [],
+  "normal_020": [],
+  "loss_light_01": [
+    {
+      "start": 1700000020.29,
+      "end": 1700000069.38,
+      "scenario": "loss_light"
+    },
+    {
+      "start": 1700000077.7,
+      "end": 1700000118.84,
+      "scenario": "loss_light"
+    },
+    {
+      "start": 1700000124.46,
+      "end": 1700000171.22,
+      "scenario": "loss_light"
+    }
+  ],
+  "loss_light_02": [
+    {
+      "start": 1700000057.55,
+      "end": 1700000085.24,
+      "scenario": "loss_light"
+    }
+  ],
+  "loss_light_03": [
+    {
+      "start": 1700000053.43,
+      "end": 1700000090.52,
+      "scenario": "loss_light"
+    },
+    {
+      "start": 1700000133.68,
+      "end": 1700000168.1,
+      "scenario": "loss_light"
+    }
+  ],
+  "loss_light_04": [
+    {
+      "start": 1700000026.51,
+      "end": 1700000060.86,
+      "scenario": "loss_light"
+    },
+    {
+      "start": 1700000086.4,
+      "end": 1700000119.77,
+      "scenario": "loss_light"
+    },
+    {
+      "start": 1700000125.66,
+      "end": 1700000154.58,
+      "scenario": "loss_light"
+    }
+  ],
+  "loss_light_05": [
+    {
+      "start": 1700000078.75,
+      "end": 1700000138.95,
+      "scenario": "loss_light"
+    }
+  ],
+  "loss_light_06": [
+    {
+      "start": 1700000096.27,
+      "end": 1700000146.02,
+      "scenario": "loss_light"
+    }
+  ],
+  "loss_heavy_01": [
+    {
+      "start": 1700000047.98,
+      "end": 1700000074.21,
+      "scenario": "loss_heavy"
+    },
+    {
+      "start": 1700000101.12,
+      "end": 1700000162.04,
+      "scenario": "loss_heavy"
+    }
+  ],
+  "loss_heavy_02": [
+    {
+      "start": 1700000032.65,
+      "end": 1700000073.65,
+      "scenario": "loss_heavy"
+    },
+    {
+      "start": 1700000105.04,
+      "end": 1700000137.29,
+      "scenario": "loss_heavy"
+    }
+  ],
+  "loss_heavy_03": [
+    {
+      "start": 1700000038.9,
+      "end": 1700000089.88,
+      "scenario": "loss_heavy"
+    },
+    {
+      "start": 1700000104.44,
+      "end": 1700000171.86,
+      "scenario": "loss_heavy"
+    }
+  ],
+  "loss_heavy_04": [
+    {
+      "start": 1700000034.45,
+      "end": 1700000063.63,
+      "scenario": "loss_heavy"
+    },
+    {
+      "start": 1700000089.54,
+      "end": 1700000120.24,
+      "scenario": "loss_heavy"
+    },
+    {
+      "start": 1700000126.84,
+      "end": 1700000168.44,
+      "scenario": "loss_heavy"
+    }
+  ],
+  "loss_heavy_05": [
+    {
+      "start": 1700000024.96,
+      "end": 1700000065.98,
+      "scenario": "loss_heavy"
+    },
+    {
+      "start": 1700000088.25,
+      "end": 1700000117.09,
+      "scenario": "loss_heavy"
+    },
+    {
+      "start": 1700000129.05,
+      "end": 1700000163.36,
+      "scenario": "loss_heavy"
+    }
+  ],
+  "loss_heavy_06": [
+    {
+      "start": 1700000059.84,
+      "end": 1700000086.59,
+      "scenario": "loss_heavy"
+    },
+    {
+      "start": 1700000106.05,
+      "end": 1700000167.35,
+      "scenario": "loss_heavy"
+    }
+  ],
+  "delay_01": [
+    {
+      "start": 1700000021.65,
+      "end": 1700000068.91,
+      "scenario": "delay"
+    },
+    {
+      "start": 1700000089.18,
+      "end": 1700000116.15,
+      "scenario": "delay"
+    },
+    {
+      "start": 1700000128.71,
+      "end": 1700000172.11,
+      "scenario": "delay"
+    }
+  ],
+  "delay_02": [
+    {
+      "start": 1700000041.33,
+      "end": 1700000092.59,
+      "scenario": "delay"
+    },
+    {
+      "start": 1700000112.1,
+      "end": 1700000169.4,
+      "scenario": "delay"
+    }
+  ],
+  "delay_03": [
+    {
+      "start": 1700000057.48,
+      "end": 1700000106.63,
+      "scenario": "delay"
+    }
+  ],
+  "delay_04": [
+    {
+      "start": 1700000106.74,
+      "end": 1700000160.3,
+      "scenario": "delay"
+    }
+  ],
+  "delay_05": [
+    {
+      "start": 1700000037.55,
+      "end": 1700000078.3,
+      "scenario": "delay"
+    },
+    {
+      "start": 1700000128.9,
+      "end": 1700000167.57,
+      "scenario": "delay"
+    }
+  ],
+  "delay_06": [
+    {
+      "start": 1700000035.17,
+      "end": 1700000092.55,
+      "scenario": "delay"
+    },
+    {
+      "start": 1700000114.11,
+      "end": 1700000166.67,
+      "scenario": "delay"
+    }
+  ],
+  "dns_slow_01": [
+    {
+      "start": 1700000029.84,
+      "end": 1700000070.33,
+      "scenario": "dns_slow"
+    }
+  ],
+  "dns_slow_02": [
+    {
+      "start": 1700000022.87,
+      "end": 1700000067.9,
+      "scenario": "dns_slow"
+    },
+    {
+      "start": 1700000071.86,
+      "end": 1700000102.4,
+      "scenario": "dns_slow"
+    },
+    {
+      "start": 1700000124.49,
+      "end": 1700000154.47,
+      "scenario": "dns_slow"
+    }
+  ],
+  "dns_slow_03": [
+    {
+      "start": 1700000053.12,
+      "end": 1700000088.38,
+      "scenario": "dns_slow"
+    },
+    {
+      "start": 1700000115.06,
+      "end": 1700000148.63,
+      "scenario": "dns_slow"
+    }
+  ],
+  "dns_slow_04": [
+    {
+      "start": 1700000052.92,
+      "end": 1700000095.4,
+      "scenario": "dns_slow"
+    },
+    {
+      "start": 1700000129.61,
+      "end": 1700000169.09,
+      "scenario": "dns_slow"
+    }
+  ],
+  "dns_slow_05": [
+    {
+      "start": 1700000113.45,
+      "end": 1700000160.72,
+      "scenario": "dns_slow"
+    }
+  ],
+  "dns_slow_06": [
+    {
+      "start": 1700000021.63,
+      "end": 1700000063.45,
+      "scenario": "dns_slow"
+    },
+    {
+      "start": 1700000082.0,
+      "end": 1700000120.51,
+      "scenario": "dns_slow"
+    },
+    {
+      "start": 1700000127.73,
+      "end": 1700000172.22,
+      "scenario": "dns_slow"
+    }
+  ],
+  "flood_burst_01": [
+    {
+      "start": 1700000041.65,
+      "end": 1700000085.09,
+      "scenario": "flood_burst"
+    },
+    {
+      "start": 1700000122.97,
+      "end": 1700000162.0,
+      "scenario": "flood_burst"
+    }
+  ],
+  "flood_burst_02": [
+    {
+      "start": 1700000031.31,
+      "end": 1700000062.56,
+      "scenario": "flood_burst"
+    },
+    {
+      "start": 1700000089.07,
+      "end": 1700000116.77,
+      "scenario": "flood_burst"
+    },
+    {
+      "start": 1700000125.63,
+      "end": 1700000166.3,
+      "scenario": "flood_burst"
+    }
+  ],
+  "flood_burst_03": [
+    {
+      "start": 1700000033.97,
+      "end": 1700000069.64,
+      "scenario": "flood_burst"
+    },
+    {
+      "start": 1700000084.14,
+      "end": 1700000114.81,
+      "scenario": "flood_burst"
+    },
+    {
+      "start": 1700000124.26,
+      "end": 1700000171.61,
+      "scenario": "flood_burst"
+    }
+  ],
+  "flood_burst_04": [
+    {
+      "start": 1700000027.0,
+      "end": 1700000069.3,
+      "scenario": "flood_burst"
+    },
+    {
+      "start": 1700000074.23,
+      "end": 1700000119.69,
+      "scenario": "flood_burst"
+    },
+    {
+      "start": 1700000133.42,
+      "end": 1700000161.07,
+      "scenario": "flood_burst"
+    }
+  ],
+  "flood_burst_05": [
+    {
+      "start": 1700000024.93,
+      "end": 1700000071.99,
+      "scenario": "flood_burst"
+    },
+    {
+      "start": 1700000126.28,
+      "end": 1700000168.03,
+      "scenario": "flood_burst"
+    }
+  ],
+  "flood_burst_06": [
+    {
+      "start": 1700000035.13,
+      "end": 1700000080.43,
+      "scenario": "flood_burst"
+    },
+    {
+      "start": 1700000125.8,
+      "end": 1700000163.53,
+      "scenario": "flood_burst"
+    }
+  ],
+  "small_packet_storm_01": [
+    {
+      "start": 1700000022.47,
+      "end": 1700000069.14,
+      "scenario": "small_packet_storm"
+    },
+    {
+      "start": 1700000072.21,
+      "end": 1700000120.01,
+      "scenario": "small_packet_storm"
+    },
+    {
+      "start": 1700000130.03,
+      "end": 1700000163.12,
+      "scenario": "small_packet_storm"
+    }
+  ],
+  "small_packet_storm_02": [
+    {
+      "start": 1700000024.63,
+      "end": 1700000060.64,
+      "scenario": "small_packet_storm"
+    },
+    {
+      "start": 1700000073.77,
+      "end": 1700000114.92,
+      "scenario": "small_packet_storm"
+    },
+    {
+      "start": 1700000133.6,
+      "end": 1700000159.33,
+      "scenario": "small_packet_storm"
+    }
+  ],
+  "small_packet_storm_03": [
+    {
+      "start": 1700000021.5,
+      "end": 1700000058.06,
+      "scenario": "small_packet_storm"
+    },
+    {
+      "start": 1700000082.26,
+      "end": 1700000110.07,
+      "scenario": "small_packet_storm"
+    },
+    {
+      "start": 1700000133.96,
+      "end": 1700000171.15,
+      "scenario": "small_packet_storm"
+    }
+  ],
+  "small_packet_storm_04": [
+    {
+      "start": 1700000033.16,
+      "end": 1700000066.02,
+      "scenario": "small_packet_storm"
+    },
+    {
+      "start": 1700000076.98,
+      "end": 1700000119.73,
+      "scenario": "small_packet_storm"
+    },
+    {
+      "start": 1700000139.65,
+      "end": 1700000169.91,
+      "scenario": "small_packet_storm"
+    }
+  ],
+  "small_packet_storm_05": [
+    {
+      "start": 1700000076.7,
+      "end": 1700000135.06,
+      "scenario": "small_packet_storm"
+    }
+  ],
+  "small_packet_storm_06": [
+    {
+      "start": 1700000020.79,
+      "end": 1700000078.63,
+      "scenario": "small_packet_storm"
+    },
+    {
+      "start": 1700000109.65,
+      "end": 1700000169.23,
+      "scenario": "small_packet_storm"
+    }
+  ],
+  "portscan_01": [
+    {
+      "start": 1700000021.65,
+      "end": 1700000049.57,
+      "scenario": "portscan"
+    },
+    {
+      "start": 1700000074.93,
+      "end": 1700000114.49,
+      "scenario": "portscan"
+    },
+    {
+      "start": 1700000131.75,
+      "end": 1700000160.62,
+      "scenario": "portscan"
+    }
+  ],
+  "portscan_02": [
+    {
+      "start": 1700000056.95,
+      "end": 1700000103.4,
+      "scenario": "portscan"
+    }
+  ],
+  "portscan_03": [
+    {
+      "start": 1700000038.14,
+      "end": 1700000065.34,
+      "scenario": "portscan"
+    },
+    {
+      "start": 1700000077.02,
+      "end": 1700000120.07,
+      "scenario": "portscan"
+    },
+    {
+      "start": 1700000124.14,
+      "end": 1700000153.59,
+      "scenario": "portscan"
+    }
+  ],
+  "portscan_04": [
+    {
+      "start": 1700000047.17,
+      "end": 1700000092.9,
+      "scenario": "portscan"
+    },
+    {
+      "start": 1700000110.46,
+      "end": 1700000147.28,
+      "scenario": "portscan"
+    }
+  ],
+  "portscan_05": [
+    {
+      "start": 1700000047.15,
+      "end": 1700000089.54,
+      "scenario": "portscan"
+    },
+    {
+      "start": 1700000123.98,
+      "end": 1700000150.01,
+      "scenario": "portscan"
+    }
+  ],
+  "portscan_06": [
+    {
+      "start": 1700000030.73,
+      "end": 1700000068.65,
+      "scenario": "portscan"
+    },
+    {
+      "start": 1700000080.52,
+      "end": 1700000120.08,
+      "scenario": "portscan"
+    },
+    {
+      "start": 1700000127.26,
+      "end": 1700000169.88,
+      "scenario": "portscan"
+    }
+  ],
+  "arp_spoof_01": [
+    {
+      "start": 1700000071.92,
+      "end": 1700000111.33,
+      "scenario": "arp_spoof"
+    }
+  ],
+  "arp_spoof_02": [
+    {
+      "start": 1700000096.87,
+      "end": 1700000122.69,
+      "scenario": "arp_spoof"
+    }
+  ],
+  "arp_spoof_03": [
+    {
+      "start": 1700000038.0,
+      "end": 1700000068.95,
+      "scenario": "arp_spoof"
+    },
+    {
+      "start": 1700000079.19,
+      "end": 1700000105.31,
+      "scenario": "arp_spoof"
+    },
+    {
+      "start": 1700000123.89,
+      "end": 1700000171.3,
+      "scenario": "arp_spoof"
+    }
+  ],
+  "arp_spoof_04": [
+    {
+      "start": 1700000027.53,
+      "end": 1700000087.29,
+      "scenario": "arp_spoof"
+    }
+  ],
+  "arp_spoof_05": [
+    {
+      "start": 1700000020.04,
+      "end": 1700000062.65,
+      "scenario": "arp_spoof"
+    },
+    {
+      "start": 1700000077.28,
+      "end": 1700000119.85,
+      "scenario": "arp_spoof"
+    },
+    {
+      "start": 1700000123.9,
+      "end": 1700000172.22,
+      "scenario": "arp_spoof"
+    }
+  ],
+  "arp_spoof_06": [
+    {
+      "start": 1700000122.35,
+      "end": 1700000163.75,
+      "scenario": "arp_spoof"
+    }
+  ],
+  "combined_01": [
+    {
+      "start": 1700000045.64,
+      "end": 1700000089.4,
+      "scenario": "loss_light+flood_burst"
+    },
+    {
+      "start": 1700000128.64,
+      "end": 1700000165.97,
+      "scenario": "loss_light+flood_burst"
+    }
+  ],
+  "combined_02": [
+    {
+      "start": 1700000020.96,
+      "end": 1700000068.13,
+      "scenario": "loss_light+portscan"
+    },
+    {
+      "start": 1700000073.62,
+      "end": 1700000114.07,
+      "scenario": "dns_slow+flood_burst"
+    },
+    {
+      "start": 1700000123.47,
+      "end": 1700000152.33,
+      "scenario": "delay+small_packet_storm"
+    }
+  ],
+  "combined_03": [
+    {
+      "start": 1700000063.13,
+      "end": 1700000119.26,
+      "scenario": "loss_light+portscan"
+    }
+  ],
+  "combined_04": [
+    {
+      "start": 1700000022.57,
+      "end": 1700000054.99,
+      "scenario": "loss_light+flood_burst"
+    },
+    {
+      "start": 1700000075.03,
+      "end": 1700000121.23,
+      "scenario": "dns_slow+flood_burst"
+    },
+    {
+      "start": 1700000123.34,
+      "end": 1700000172.53,
+      "scenario": "delay+small_packet_storm"
+    }
+  ],
+  "combined_05": [
+    {
+      "start": 1700000025.29,
+      "end": 1700000066.91,
+      "scenario": "loss_light+portscan"
+    },
+    {
+      "start": 1700000072.22,
+      "end": 1700000119.5,
+      "scenario": "dns_slow+flood_burst"
+    },
+    {
+      "start": 1700000131.83,
+      "end": 1700000171.33,
+      "scenario": "loss_light+portscan"
+    }
+  ],
+  "combined_06": [
+    {
+      "start": 1700000041.92,
+      "end": 1700000091.61,
+      "scenario": "loss_light+portscan"
+    },
+    {
+      "start": 1700000104.48,
+      "end": 1700000152.11,
+      "scenario": "delay+small_packet_storm"
+    }
+  ]
+}
