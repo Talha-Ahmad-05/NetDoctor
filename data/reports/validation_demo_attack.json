@@ -1,0 +1,52 @@
+{
+  "capture": "demo_attack.pcap",
+  "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+  "netdoctor": {
+    "packets": 2044,
+    "retransmissions": 2,
+    "rtt_count": 70,
+    "rtt_median_ms": 19.792,
+    "dns_count": 36,
+    "dns_median_ms": 39.706
+  },
+  "tshark": {
+    "packets": 2044,
+    "retransmissions": 2,
+    "retransmissions_all": 402,
+    "retransmissions_syn": 400,
+    "rtt_count": 70,
+    "rtt_median_ms": 20.192,
+    "dns_count": 36,
+    "dns_median_ms": 39.706
+  },
+  "checks": [
+    {
+      "metric": "Packets",
+      "netdoctor": "2044",
+      "tshark": "2044",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "metric": "TCP Retrans",
+      "netdoctor": "2",
+      "tshark": "2",
+      "status": "PASS",
+      "note": "400 of 402 tshark retrans are SYN retrans"
+    },
+    {
+      "metric": "Handshake RTT",
+      "netdoctor": "70 (19.792ms)",
+      "tshark": "70 (20.192ms)",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "metric": "DNS Latency",
+      "netdoctor": "36 (39.706ms)",
+      "tshark": "36 (39.706ms)",
+      "status": "PASS",
+      "note": ""
+    }
+  ]
+}

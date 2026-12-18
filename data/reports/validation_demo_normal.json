@@ -1,0 +1,52 @@
+{
+  "capture": "demo_normal.pcap",
+  "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+  "netdoctor": {
+    "packets": 1553,
+    "retransmissions": 6,
+    "rtt_count": 80,
+    "rtt_median_ms": 28.724,
+    "dns_count": 46,
+    "dns_median_ms": 31.441
+  },
+  "tshark": {
+    "packets": 1553,
+    "retransmissions": 6,
+    "retransmissions_all": 6,
+    "retransmissions_syn": 0,
+    "rtt_count": 80,
+    "rtt_median_ms": 29.124,
+    "dns_count": 46,
+    "dns_median_ms": 31.441
+  },
+  "checks": [
+    {
+      "metric": "Packets",
+      "netdoctor": "1553",
+      "tshark": "1553",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "metric": "TCP Retrans",
+      "netdoctor": "6",
+      "tshark": "6",
+      "status": "PASS",
+      "note": "0 of 6 tshark retrans are SYN retrans"
+    },
+    {
+      "metric": "Handshake RTT",
+      "netdoctor": "80 (28.724ms)",
+      "tshark": "80 (29.124ms)",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "metric": "DNS Latency",
+      "netdoctor": "46 (31.441ms)",
+      "tshark": "46 (31.441ms)",
+      "status": "PASS",
+      "note": ""
+    }
+  ]
+}

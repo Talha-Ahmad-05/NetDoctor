@@ -1,0 +1,52 @@
+{
+  "capture": "live_20261216_123435.pcap",
+  "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+  "netdoctor": {
+    "packets": 25,
+    "retransmissions": 0,
+    "rtt_count": 0,
+    "rtt_median_ms": null,
+    "dns_count": 0,
+    "dns_median_ms": null
+  },
+  "tshark": {
+    "packets": 25,
+    "retransmissions": 0,
+    "retransmissions_all": 0,
+    "retransmissions_syn": 0,
+    "rtt_count": 0,
+    "rtt_median_ms": null,
+    "dns_count": 0,
+    "dns_median_ms": null
+  },
+  "checks": [
+    {
+      "metric": "Packets",
+      "netdoctor": "25",
+      "tshark": "25",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "metric": "TCP Retrans",
+      "netdoctor": "0",
+      "tshark": "0",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "metric": "Handshake RTT",
+      "netdoctor": "0 (-ms)",
+      "tshark": "0 (-ms)",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "metric": "DNS Latency",
+      "netdoctor": "0 (-ms)",
+      "tshark": "0 (-ms)",
+      "status": "PASS",
+      "note": ""
+    }
+  ]
+}

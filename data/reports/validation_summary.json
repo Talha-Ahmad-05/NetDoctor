@@ -1,0 +1,734 @@
+{
+  "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+  "captures_checked": 14,
+  "results": [
+    {
+      "capture": "demo_attack.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 2044,
+        "retransmissions": 2,
+        "rtt_count": 70,
+        "rtt_median_ms": 19.792,
+        "dns_count": 36,
+        "dns_median_ms": 39.706
+      },
+      "tshark": {
+        "packets": 2044,
+        "retransmissions": 2,
+        "retransmissions_all": 402,
+        "retransmissions_syn": 400,
+        "rtt_count": 70,
+        "rtt_median_ms": 20.192,
+        "dns_count": 36,
+        "dns_median_ms": 39.706
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "2044",
+          "tshark": "2044",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "2",
+          "tshark": "2",
+          "status": "PASS",
+          "note": "400 of 402 tshark retrans are SYN retrans"
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "70 (19.792ms)",
+          "tshark": "70 (20.192ms)",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "36 (39.706ms)",
+          "tshark": "36 (39.706ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "capture": "demo_fault.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 2274,
+        "retransmissions": 161,
+        "rtt_count": 72,
+        "rtt_median_ms": 18.852,
+        "dns_count": 41,
+        "dns_median_ms": 38.538
+      },
+      "tshark": {
+        "packets": 2274,
+        "retransmissions": 161,
+        "retransmissions_all": 161,
+        "retransmissions_syn": 0,
+        "rtt_count": 72,
+        "rtt_median_ms": 19.252,
+        "dns_count": 41,
+        "dns_median_ms": 38.538
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "2274",
+          "tshark": "2274",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "161",
+          "tshark": "161",
+          "status": "PASS",
+          "note": "0 of 161 tshark retrans are SYN retrans"
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "72 (18.852ms)",
+          "tshark": "72 (19.252ms)",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "41 (38.538ms)",
+          "tshark": "41 (38.538ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "capture": "demo_normal.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 1553,
+        "retransmissions": 6,
+        "rtt_count": 80,
+        "rtt_median_ms": 28.724,
+        "dns_count": 46,
+        "dns_median_ms": 31.441
+      },
+      "tshark": {
+        "packets": 1553,
+        "retransmissions": 6,
+        "retransmissions_all": 6,
+        "retransmissions_syn": 0,
+        "rtt_count": 80,
+        "rtt_median_ms": 29.124,
+        "dns_count": 46,
+        "dns_median_ms": 31.441
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "1553",
+          "tshark": "1553",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "6",
+          "tshark": "6",
+          "status": "PASS",
+          "note": "0 of 6 tshark retrans are SYN retrans"
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "80 (28.724ms)",
+          "tshark": "80 (29.124ms)",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "46 (31.441ms)",
+          "tshark": "46 (31.441ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "capture": "live_20261216_123435.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 25,
+        "retransmissions": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "tshark": {
+        "packets": 25,
+        "retransmissions": 0,
+        "retransmissions_all": 0,
+        "retransmissions_syn": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "25",
+          "tshark": "25",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "0",
+          "tshark": "0",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "capture": "live_20261216_124003.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 25,
+        "retransmissions": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "tshark": {
+        "packets": 25,
+        "retransmissions": 0,
+        "retransmissions_all": 0,
+        "retransmissions_syn": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "25",
+          "tshark": "25",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "0",
+          "tshark": "0",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "capture": "live_20261216_124424.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 25,
+        "retransmissions": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "tshark": {
+        "packets": 25,
+        "retransmissions": 0,
+        "retransmissions_all": 0,
+        "retransmissions_syn": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "25",
+          "tshark": "25",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "0",
+          "tshark": "0",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "capture": "live_20261216_125330.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 25,
+        "retransmissions": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "tshark": {
+        "packets": 25,
+        "retransmissions": 0,
+        "retransmissions_all": 0,
+        "retransmissions_syn": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "25",
+          "tshark": "25",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "0",
+          "tshark": "0",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "capture": "live_20261216_130748.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 25,
+        "retransmissions": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "tshark": {
+        "packets": 25,
+        "retransmissions": 0,
+        "retransmissions_all": 0,
+        "retransmissions_syn": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "25",
+          "tshark": "25",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "0",
+          "tshark": "0",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "capture": "live_20261216_131215.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 25,
+        "retransmissions": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "tshark": {
+        "packets": 25,
+        "retransmissions": 0,
+        "retransmissions_all": 0,
+        "retransmissions_syn": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "25",
+          "tshark": "25",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "0",
+          "tshark": "0",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "capture": "live_20261216_163050.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 25,
+        "retransmissions": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "tshark": {
+        "packets": 25,
+        "retransmissions": 0,
+        "retransmissions_all": 0,
+        "retransmissions_syn": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "25",
+          "tshark": "25",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "0",
+          "tshark": "0",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "capture": "sample_arpspoof.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 8,
+        "retransmissions": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "tshark": {
+        "packets": 8,
+        "retransmissions": 0,
+        "retransmissions_all": 0,
+        "retransmissions_syn": 0,
+        "rtt_count": 0,
+        "rtt_median_ms": null,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "8",
+          "tshark": "8",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "0",
+          "tshark": "0",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "capture": "sample_fault.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 43,
+        "retransmissions": 7,
+        "rtt_count": 3,
+        "rtt_median_ms": 22.0,
+        "dns_count": 1,
+        "dns_median_ms": 420.0
+      },
+      "tshark": {
+        "packets": 43,
+        "retransmissions": 7,
+        "retransmissions_all": 7,
+        "retransmissions_syn": 0,
+        "rtt_count": 3,
+        "rtt_median_ms": 22.5,
+        "dns_count": 1,
+        "dns_median_ms": 420.0
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "43",
+          "tshark": "43",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "7",
+          "tshark": "7",
+          "status": "PASS",
+          "note": "0 of 7 tshark retrans are SYN retrans"
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "3 (22.0ms)",
+          "tshark": "3 (22.5ms)",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "1 (420.0ms)",
+          "tshark": "1 (420.0ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "capture": "sample_normal.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 44,
+        "retransmissions": 0,
+        "rtt_count": 2,
+        "rtt_median_ms": 21.0,
+        "dns_count": 1,
+        "dns_median_ms": 12.0
+      },
+      "tshark": {
+        "packets": 44,
+        "retransmissions": 0,
+        "retransmissions_all": 0,
+        "retransmissions_syn": 0,
+        "rtt_count": 2,
+        "rtt_median_ms": 21.5,
+        "dns_count": 1,
+        "dns_median_ms": 12.0
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "44",
+          "tshark": "44",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "0",
+          "tshark": "0",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "2 (21.0ms)",
+          "tshark": "2 (21.5ms)",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "1 (12.0ms)",
+          "tshark": "1 (12.0ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "capture": "sample_portscan.pcap",
+      "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+      "netdoctor": {
+        "packets": 308,
+        "retransmissions": 0,
+        "rtt_count": 3,
+        "rtt_median_ms": 2.0,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "tshark": {
+        "packets": 308,
+        "retransmissions": 0,
+        "retransmissions_all": 0,
+        "retransmissions_syn": 0,
+        "rtt_count": 4,
+        "rtt_median_ms": 2.001,
+        "dns_count": 0,
+        "dns_median_ms": null
+      },
+      "checks": [
+        {
+          "metric": "Packets",
+          "netdoctor": "308",
+          "tshark": "308",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "TCP Retrans",
+          "netdoctor": "0",
+          "tshark": "0",
+          "status": "PASS",
+          "note": ""
+        },
+        {
+          "metric": "Handshake RTT",
+          "netdoctor": "3 (2.0ms)",
+          "tshark": "4 (2.001ms)",
+          "status": "NOTE",
+          "note": "Wireshark initial_rtt is capture-side; NetDoctor uses max(d1, d2) excl. retrans"
+        },
+        {
+          "metric": "DNS Latency",
+          "netdoctor": "0 (-ms)",
+          "tshark": "0 (-ms)",
+          "status": "PASS",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

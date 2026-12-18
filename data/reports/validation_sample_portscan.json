@@ -1,0 +1,52 @@
+{
+  "capture": "sample_portscan.pcap",
+  "tshark_path": "C:\\Program Files\\Wireshark\\tshark.exe",
+  "netdoctor": {
+    "packets": 308,
+    "retransmissions": 0,
+    "rtt_count": 3,
+    "rtt_median_ms": 2.0,
+    "dns_count": 0,
+    "dns_median_ms": null
+  },
+  "tshark": {
+    "packets": 308,
+    "retransmissions": 0,
+    "retransmissions_all": 0,
+    "retransmissions_syn": 0,
+    "rtt_count": 4,
+    "rtt_median_ms": 2.001,
+    "dns_count": 0,
+    "dns_median_ms": null
+  },
+  "checks": [
+    {
+      "metric": "Packets",
+      "netdoctor": "308",
+      "tshark": "308",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "metric": "TCP Retrans",
+      "netdoctor": "0",
+      "tshark": "0",
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "metric": "Handshake RTT",
+      "netdoctor": "3 (2.0ms)",
+      "tshark": "4 (2.001ms)",
+      "status": "NOTE",
+      "note": "Wireshark initial_rtt is capture-side; NetDoctor uses max(d1, d2) excl. retrans"
+    },
+    {
+      "metric": "DNS Latency",
+      "netdoctor": "0 (-ms)",
+      "tshark": "0 (-ms)",
+      "status": "PASS",
+      "note": ""
+    }
+  ]
+}

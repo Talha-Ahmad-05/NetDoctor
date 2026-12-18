@@ -1,0 +1,662 @@
+{
+  "model_path": "C:\\My Projects\\Python\\NetDoctor\\data\\models\\isolation_forest.joblib",
+  "trained_at": "2026-12-17T00:01:00Z",
+  "dataset": {
+    "sessions_total": 80,
+    "sessions_by_role": {
+      "anomalous": 54,
+      "normal": 20,
+      "real_normal": 6
+    },
+    "sessions_by_scenario": {
+      "normal": 20,
+      "loss_light": 6,
+      "loss_heavy": 6,
+      "delay": 6,
+      "dns_slow": 6,
+      "flood_burst": 6,
+      "small_packet_storm": 6,
+      "portscan": 6,
+      "arp_spoof": 6,
+      "combined": 6,
+      "external_normal": 6
+    },
+    "windows_total": 2799,
+    "clean_windows": 2680,
+    "ambiguous_excluded": 119,
+    "windows_by_label": {
+      "0": 1713,
+      "1": 967,
+      "-1": 119
+    }
+  },
+  "real_world": {
+    "status": "ok",
+    "files": 1,
+    "chunks": 6,
+    "windows_total": 136,
+    "windows_clean": 106,
+    "excluded_by_rules": 30,
+    "real_weight": 3,
+    "threshold_synthetic": 0.520816,
+    "threshold_real": 0.593401,
+    "n_val_real": 17,
+    "per_role_counts": {
+      "train_chunks": 4,
+      "val_chunks": 1,
+      "test_chunks": 1,
+      "train_windows": 76,
+      "train_windows_weighted": 228,
+      "val_windows": 17,
+      "test_windows": 13
+    },
+    "false_alarm_rate": {
+      "isolation_forest": 0.5385,
+      "threshold_baseline": 0.0,
+      "hybrid": 0.5385,
+      "test_windows": 13,
+      "if_flagged": 7,
+      "baseline_flagged": 0,
+      "hybrid_flagged": 7
+    }
+  },
+  "threshold": 0.593401,
+  "threshold_synthetic": 0.520816,
+  "threshold_real": 0.593401,
+  "n_val_real": 17,
+  "target_fpr": 0.02,
+  "features": [
+    "log_throughput",
+    "log_packets",
+    "flow_count",
+    "avg_packet_size",
+    "packets_per_flow",
+    "retrans_rate",
+    "rtt_ms",
+    "dns_ms",
+    "log_dst_ports",
+    "has_rtt",
+    "has_dns"
+  ],
+  "seed_42": {
+    "train_sessions": 16,
+    "val_sessions": 4,
+    "test_sessions": 60,
+    "n_train_windows": 659,
+    "n_val_windows": 125,
+    "n_test_windows": 2035,
+    "isolation_forest": {
+      "precision": 0.9827586206896551,
+      "recall": 0.1768355739400207,
+      "f1": 0.29973707274320777,
+      "f1_score": 0.29973707274320777,
+      "accuracy": 0.6073710073710074,
+      "fpr": 0.0028089887640449437,
+      "tn": 1065,
+      "fp": 3,
+      "fn": 796,
+      "tp": 171,
+      "support": 967,
+      "total": 2035,
+      "confusion_matrix": [
+        [
+          1065,
+          3
+        ],
+        [
+          796,
+          171
+        ]
+      ]
+    },
+    "threshold_baseline": {
+      "precision": 0.9500924214417745,
+      "recall": 0.531540847983454,
+      "f1": 0.6816976127320956,
+      "f1_score": 0.6816976127320956,
+      "accuracy": 0.7641277641277642,
+      "fpr": 0.025280898876404494,
+      "tn": 1041,
+      "fp": 27,
+      "fn": 453,
+      "tp": 514,
+      "support": 967,
+      "total": 2035,
+      "confusion_matrix": [
+        [
+          1041,
+          27
+        ],
+        [
+          453,
+          514
+        ]
+      ]
+    },
+    "hybrid": {
+      "precision": 0.9546979865771812,
+      "recall": 0.5884177869700103,
+      "f1": 0.72808701215611,
+      "f1_score": 0.72808701215611,
+      "accuracy": 0.7911547911547911,
+      "fpr": 0.025280898876404494,
+      "tn": 1041,
+      "fp": 27,
+      "fn": 398,
+      "tp": 569,
+      "support": 967,
+      "total": 2035,
+      "confusion_matrix": [
+        [
+          1041,
+          27
+        ],
+        [
+          398,
+          569
+        ]
+      ]
+    },
+    "per_scenario": {
+      "arp_spoof": {
+        "if_recall": 0.0,
+        "baseline_recall": 0.024691358024691357,
+        "hybrid_recall": 0.024691358024691357,
+        "windows": 81
+      },
+      "combined": {
+        "if_recall": 0.392,
+        "baseline_recall": 0.736,
+        "hybrid_recall": 0.768,
+        "windows": 125
+      },
+      "delay": {
+        "if_recall": 0.02912621359223301,
+        "baseline_recall": 1.0,
+        "hybrid_recall": 1.0,
+        "windows": 103
+      },
+      "dns_slow": {
+        "if_recall": 0.11224489795918367,
+        "baseline_recall": 0.9897959183673469,
+        "hybrid_recall": 0.9897959183673469,
+        "windows": 98
+      },
+      "flood_burst": {
+        "if_recall": 0.00847457627118644,
+        "baseline_recall": 0.0,
+        "hybrid_recall": 0.00847457627118644,
+        "windows": 118
+      },
+      "loss_heavy": {
+        "if_recall": 0.4482758620689655,
+        "baseline_recall": 1.0,
+        "hybrid_recall": 1.0,
+        "windows": 116
+      },
+      "loss_light": {
+        "if_recall": 0.16483516483516483,
+        "baseline_recall": 0.02197802197802198,
+        "hybrid_recall": 0.17582417582417584,
+        "windows": 91
+      },
+      "portscan": {
+        "if_recall": 0.018691588785046728,
+        "baseline_recall": 0.9345794392523364,
+        "hybrid_recall": 0.9345794392523364,
+        "windows": 107
+      },
+      "small_packet_storm": {
+        "if_recall": 0.296875,
+        "baseline_recall": 0.015625,
+        "hybrid_recall": 0.296875,
+        "windows": 128
+      }
+    }
+  },
+  "five_seed_summary": {
+    "isolation_forest": {
+      "precision": {
+        "mean": 0.9712,
+        "std": 0.0135
+      },
+      "recall": {
+        "mean": 0.5009,
+        "std": 0.0807
+      },
+      "f1": {
+        "mean": 0.6567,
+        "std": 0.0669
+      },
+      "fpr": {
+        "mean": 0.0142,
+        "std": 0.0086
+      },
+      "accuracy": {
+        "mean": 0.7554,
+        "std": 0.035
+      }
+    },
+    "threshold_baseline": {
+      "precision": {
+        "mean": 0.9565,
+        "std": 0.0031
+      },
+      "recall": {
+        "mean": 0.5315,
+        "std": 0.0
+      },
+      "f1": {
+        "mean": 0.6833,
+        "std": 0.0008
+      },
+      "fpr": {
+        "mean": 0.0219,
+        "std": 0.0016
+      },
+      "accuracy": {
+        "mean": 0.7659,
+        "std": 0.0009
+      }
+    },
+    "hybrid": {
+      "precision": {
+        "mean": 0.9592,
+        "std": 0.0077
+      },
+      "recall": {
+        "mean": 0.7667,
+        "std": 0.0414
+      },
+      "f1": {
+        "mean": 0.8515,
+        "std": 0.0238
+      },
+      "fpr": {
+        "mean": 0.0298,
+        "std": 0.0071
+      },
+      "accuracy": {
+        "mean": 0.8735,
+        "std": 0.0172
+      }
+    }
+  },
+  "per_scenario_recall": {
+    "arp_spoof": {
+      "if_recall_mean": 0.042,
+      "if_recall_std": 0.0277,
+      "baseline_recall_mean": 0.0247,
+      "baseline_recall_std": 0.0,
+      "hybrid_recall_mean": 0.0568,
+      "hybrid_recall_std": 0.0254,
+      "windows": 81
+    },
+    "combined": {
+      "if_recall_mean": 0.8272,
+      "if_recall_std": 0.0947,
+      "baseline_recall_mean": 0.736,
+      "baseline_recall_std": 0.0,
+      "hybrid_recall_mean": 0.9072,
+      "hybrid_recall_std": 0.0407,
+      "windows": 125
+    },
+    "delay": {
+      "if_recall_mean": 0.3165,
+      "if_recall_std": 0.156,
+      "baseline_recall_mean": 1.0,
+      "baseline_recall_std": 0.0,
+      "hybrid_recall_mean": 1.0,
+      "hybrid_recall_std": 0.0,
+      "windows": 103
+    },
+    "dns_slow": {
+      "if_recall_mean": 0.2796,
+      "if_recall_std": 0.0952,
+      "baseline_recall_mean": 0.9898,
+      "baseline_recall_std": 0.0,
+      "hybrid_recall_mean": 0.9898,
+      "hybrid_recall_std": 0.0,
+      "windows": 98
+    },
+    "flood_burst": {
+      "if_recall_mean": 0.5288,
+      "if_recall_std": 0.1443,
+      "baseline_recall_mean": 0.0,
+      "baseline_recall_std": 0.0,
+      "hybrid_recall_mean": 0.5288,
+      "hybrid_recall_std": 0.1443,
+      "windows": 118
+    },
+    "loss_heavy": {
+      "if_recall_mean": 0.869,
+      "if_recall_std": 0.0718,
+      "baseline_recall_mean": 1.0,
+      "baseline_recall_std": 0.0,
+      "hybrid_recall_mean": 1.0,
+      "hybrid_recall_std": 0.0,
+      "windows": 116
+    },
+    "loss_light": {
+      "if_recall_mean": 0.4088,
+      "if_recall_std": 0.0772,
+      "baseline_recall_mean": 0.022,
+      "baseline_recall_std": 0.0,
+      "hybrid_recall_mean": 0.411,
+      "hybrid_recall_std": 0.0734,
+      "windows": 91
+    },
+    "portscan": {
+      "if_recall_mean": 0.0897,
+      "if_recall_std": 0.0716,
+      "baseline_recall_mean": 0.9346,
+      "baseline_recall_std": 0.0,
+      "hybrid_recall_mean": 0.9346,
+      "hybrid_recall_std": 0.0,
+      "windows": 107
+    },
+    "small_packet_storm": {
+      "if_recall_mean": 0.8406,
+      "if_recall_std": 0.1567,
+      "baseline_recall_mean": 0.0156,
+      "baseline_recall_std": 0.0,
+      "hybrid_recall_mean": 0.8406,
+      "hybrid_recall_std": 0.1567,
+      "windows": 128
+    }
+  },
+  "hybrid": {
+    "rule": "ThresholdBaseline OR IsolationForest (per window)",
+    "five_seed_summary": {
+      "precision": {
+        "mean": 0.9592,
+        "std": 0.0077
+      },
+      "recall": {
+        "mean": 0.7667,
+        "std": 0.0414
+      },
+      "f1": {
+        "mean": 0.8515,
+        "std": 0.0238
+      },
+      "fpr": {
+        "mean": 0.0298,
+        "std": 0.0071
+      },
+      "accuracy": {
+        "mean": 0.8735,
+        "std": 0.0172
+      }
+    },
+    "seed_42": {
+      "precision": 0.9546979865771812,
+      "recall": 0.5884177869700103,
+      "f1": 0.72808701215611,
+      "f1_score": 0.72808701215611,
+      "accuracy": 0.7911547911547911,
+      "fpr": 0.025280898876404494,
+      "tn": 1041,
+      "fp": 27,
+      "fn": 398,
+      "tp": 569,
+      "support": 967,
+      "total": 2035,
+      "confusion_matrix": [
+        [
+          1041,
+          27
+        ],
+        [
+          398,
+          569
+        ]
+      ]
+    },
+    "per_scenario_recall": {
+      "arp_spoof": {
+        "recall_mean": 0.0568,
+        "recall_std": 0.0254,
+        "windows": 81
+      },
+      "combined": {
+        "recall_mean": 0.9072,
+        "recall_std": 0.0407,
+        "windows": 125
+      },
+      "delay": {
+        "recall_mean": 1.0,
+        "recall_std": 0.0,
+        "windows": 103
+      },
+      "dns_slow": {
+        "recall_mean": 0.9898,
+        "recall_std": 0.0,
+        "windows": 98
+      },
+      "flood_burst": {
+        "recall_mean": 0.5288,
+        "recall_std": 0.1443,
+        "windows": 118
+      },
+      "loss_heavy": {
+        "recall_mean": 1.0,
+        "recall_std": 0.0,
+        "windows": 116
+      },
+      "loss_light": {
+        "recall_mean": 0.411,
+        "recall_std": 0.0734,
+        "windows": 91
+      },
+      "portscan": {
+        "recall_mean": 0.9346,
+        "recall_std": 0.0,
+        "windows": 107
+      },
+      "small_packet_storm": {
+        "recall_mean": 0.8406,
+        "recall_std": 0.1567,
+        "windows": 128
+      }
+    }
+  },
+  "event_level": {
+    "tolerance_s": 5.0,
+    "test_sessions_evaluated": 59,
+    "events_total": 116,
+    "events_detected": 75,
+    "events_category_correct": 75,
+    "event_recall": 0.6466,
+    "category_correct_rate": 1.0,
+    "per_scenario": {
+      "arp_spoof": {
+        "sessions": 6,
+        "events_total": 10,
+        "events_detected": 10,
+        "events_category_correct": 10,
+        "event_recall": 1.0,
+        "category_correct_rate": 1.0
+      },
+      "combined": {
+        "sessions": 6,
+        "events_total": 14,
+        "events_detected": 11,
+        "events_category_correct": 11,
+        "event_recall": 0.7857,
+        "category_correct_rate": 1.0
+      },
+      "delay": {
+        "sessions": 6,
+        "events_total": 11,
+        "events_detected": 4,
+        "events_category_correct": 4,
+        "event_recall": 0.3636,
+        "category_correct_rate": 1.0
+      },
+      "dns_slow": {
+        "sessions": 6,
+        "events_total": 12,
+        "events_detected": 12,
+        "events_category_correct": 12,
+        "event_recall": 1.0,
+        "category_correct_rate": 1.0
+      },
+      "flood_burst": {
+        "sessions": 6,
+        "events_total": 15,
+        "events_detected": 0,
+        "events_category_correct": 0,
+        "event_recall": 0.0,
+        "category_correct_rate": 0.0
+      },
+      "loss_heavy": {
+        "sessions": 6,
+        "events_total": 14,
+        "events_detected": 14,
+        "events_category_correct": 14,
+        "event_recall": 1.0,
+        "category_correct_rate": 1.0
+      },
+      "loss_light": {
+        "sessions": 6,
+        "events_total": 11,
+        "events_detected": 4,
+        "events_category_correct": 4,
+        "event_recall": 0.3636,
+        "category_correct_rate": 1.0
+      },
+      "portscan": {
+        "sessions": 6,
+        "events_total": 14,
+        "events_detected": 14,
+        "events_category_correct": 14,
+        "event_recall": 1.0,
+        "category_correct_rate": 1.0
+      },
+      "small_packet_storm": {
+        "sessions": 6,
+        "events_total": 15,
+        "events_detected": 6,
+        "events_category_correct": 6,
+        "event_recall": 0.4,
+        "category_correct_rate": 1.0
+      }
+    },
+    "false_alarms": {
+      "normal_test_sessions": 5,
+      "normal_total_seconds": 887.45,
+      "normal_total_hours": 0.2465,
+      "findings_total": 0,
+      "findings_per_session": 0.0,
+      "findings_per_hour": 0.0
+    }
+  },
+  "score_histogram": {
+    "edges": [
+      0.37188,
+      0.38305,
+      0.39423,
+      0.4054,
+      0.41657,
+      0.42775,
+      0.43892,
+      0.4501,
+      0.46127,
+      0.47244,
+      0.48362,
+      0.49479,
+      0.50597,
+      0.51714,
+      0.52831,
+      0.53949,
+      0.55066,
+      0.56184,
+      0.57301,
+      0.58418,
+      0.59536,
+      0.60653,
+      0.6177,
+      0.62888,
+      0.64005,
+      0.65123,
+      0.6624,
+      0.67357,
+      0.68475
+    ],
+    "normal_density": [
+      3.18425,
+      10.39071,
+      13.40737,
+      11.64765,
+      7.20646,
+      10.89349,
+      7.70924,
+      5.02776,
+      3.85462,
+      2.34629,
+      1.17314,
+      1.59213,
+      1.17314,
+      6.2847,
+      1.84351,
+      0.92176,
+      0.25139,
+      0.16759,
+      0.0838,
+      0.0838,
+      0.25139,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "anomalous_density": [
+      0.46274,
+      0.83293,
+      0.83293,
+      0.64784,
+      1.01803,
+      1.01803,
+      1.38822,
+      1.01803,
+      1.29568,
+      2.03606,
+      6.20074,
+      5.73799,
+      5.09016,
+      6.20074,
+      6.66348,
+      7.03367,
+      4.81251,
+      8.14425,
+      7.58896,
+      6.84857,
+      4.07212,
+      3.23919,
+      2.31371,
+      2.22116,
+      1.94351,
+      0.55529,
+      0.1851,
+      0.09255
+    ]
+  },
+  "versions": {
+    "python": "3.14.3",
+    "scikit_learn": "1.9.0",
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "joblib": "1.5.3"
+  },
+  "training_seconds": 94.006,
+  "limitations": [
+    "WindowMetrics aggregates L3/L4 telemetry and lacks L2 MAC-conflict features, so stealthy ARP spoofing is caught by ArpSpoofDetector rules rather than window-level ML.",
+    "Trained predominantly on synthetic profile distributions; real enterprise captures should add external_normal traces for calibration.",
+    "ThresholdBaseline can outperform unsupervised Isolation Forest on severe single-metric threshold breaches, while Isolation Forest excels on subtle/multivariate anomalies (loss_light, flood_burst, small_packet_storm, combined).",
+    "Event-level false-alarm rate relies on only 5 normal test session(s) (14.8 min of normal traffic in the seed-42 test split); larger real-world normal corpora are needed to tighten false-alarm confidence bounds."
+  ]
+}
