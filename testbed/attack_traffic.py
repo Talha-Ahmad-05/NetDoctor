@@ -1,0 +1,38 @@
+import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+"""Synthetic 120s security attack demo PCAP generator writing `data/captures/demo_attack.pcap`.
+
+Owner: Talha
+"""
+
+import pathlib
+from typing import Union
+
+import config
+from testbed.traffic_lib import simulate_session, write_raw_pcap
+
+
+def generate_attack_traffic(
+    output_pcap: Union[str, pathlib.Path] = config.CAPTURES_DIR / "demo_attack.pcap",
+) -> pathlib.Path:
+    """Generate a 120s capture with port-scan probes and return its path."""
+    dest = pathlib.Path(output_pcap)
+    frames, _ = simulate_session(
+        session_id="demo_attack",
+        scenario="portscan",
+        seed=config.DATASET_SEED + 2,
+        duration_s=120.0,
+        profile_name="medium",
+    )
+    write_raw_pcap(dest, frames)
+    return dest
+
+
+def main() -> None:
+    """Generate `data/captures/demo_attack.pcap` and print the path."""
+    config.ensure_dirs()
+    out = generate_attack_traffic()
+    print(out)
+
+
+if __name__ == "__main__":
+    main()
