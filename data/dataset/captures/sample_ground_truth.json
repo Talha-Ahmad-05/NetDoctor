@@ -1,0 +1,72 @@
+{
+  "sample_normal.pcap": {
+    "file": "sample_normal.pcap",
+    "packets_total": 44,
+    "flows": 3,
+    "windows": 2,
+    "findings_count": 0,
+    "acl_count": 0,
+    "findings_by_category": {},
+    "severities": [],
+    "retransmissions_total": 0,
+    "max_handshake_rtt_ms": 22.00007438659668,
+    "max_dns_response_ms": 12.000083923339844,
+    "max_distinct_dst_ports": 1
+  },
+  "sample_fault.pcap": {
+    "file": "sample_fault.pcap",
+    "packets_total": 43,
+    "flows": 4,
+    "windows": 3,
+    "findings_count": 3,
+    "acl_count": 0,
+    "findings_by_category": {
+      "FAULT": 3
+    },
+    "severities": [
+      "HIGH",
+      "LOW",
+      "LOW"
+    ],
+    "retransmissions_total": 7,
+    "max_handshake_rtt_ms": 250.0,
+    "max_dns_response_ms": 420.0000762939453,
+    "max_distinct_dst_ports": 1
+  },
+  "sample_portscan.pcap": {
+    "file": "sample_portscan.pcap",
+    "packets_total": 308,
+    "flows": 301,
+    "windows": 1,
+    "findings_count": 1,
+    "acl_count": 1,
+    "findings_by_category": {
+      "PORT_SCAN": 1
+    },
+    "severities": [
+      "HIGH"
+    ],
+    "retransmissions_total": 0,
+    "max_handshake_rtt_ms": 6.333271662394206,
+    "max_dns_response_ms": null,
+    "max_distinct_dst_ports": 300
+  },
+  "sample_arpspoof.pcap": {
+    "file": "sample_arpspoof.pcap",
+    "packets_total": 8,
+    "flows": 0,
+    "windows": 2,
+    "findings_count": 1,
+    "acl_count": 1,
+    "findings_by_category": {
+      "ARP_SPOOF": 1
+    },
+    "severities": [
+      "HIGH"
+    ],
+    "retransmissions_total": 0,
+    "max_handshake_rtt_ms": null,
+    "max_dns_response_ms": null,
+    "max_distinct_dst_ports": 0
+  }
+}
